@@ -1,0 +1,328 @@
+{
+  "LawLevel": "法律",
+  "EngLawName": "Virtual Asset Services Act",
+  "LawName": "虛擬資產服務法",
+  "EngLawURL": "https://law.moj.gov.tw/Eng/LawClass/LawAll.aspx?pcode=G0400163",
+  "EngLawModifiedDate": "20260722",
+  "EngLawAbandonNote": "",
+  "EngLawAttachements": [],
+  "EngLawHistories": "1. Full text of 56 articles enacted and promulgated per 22 July 2026 Presidential Order No. ROC-President-Yi-Jing-11500067161; enforcement date to be set by the Executive Yuan",
+  "EngLawForeword": "",
+  "EngLawArticles": [
+    {
+      "EngArticleType": "C",
+      "EngArticleNo": "",
+      "EngArticleContent": "   Chapter I General Provisions"
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 1",
+      "EngArticleContent": "This Act is enacted to ensure the sound operation and development of virtual asset businesses, enhance the administration of virtual asset services and trading markets, protect the rights and interests of virtual asset traders, and promote financial technology innovation and the innovative application of virtual assets."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 2",
+      "EngArticleContent": "The competent authority for this Act shall be the Financial Supervisory Commission."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 3",
+      "EngArticleContent": "The terms used in this Act are defined as follows:\r\n1. Virtual Asset: Means a representation of value that uses cryptography and distributed ledger technology or other similar technology, that can be digitally stored, exchanged, or transferred, and is used for payment or investment purposes. However, it does not include the following assets:\r\nA. New Taiwan Dollars, foreign currencies, and currencies issued by the Mainland Area, Hong Kong, or Macao; securities; and other financial assets issued under other laws or regulations, in digital form.\r\nB. Non-fungible tokens whose represented value is non-substitutable.\r\n2. Issuance: Means the act of creating virtual assets and offering them for consideration, within the territory of the Republic of China, to unspecified persons or to multiple specified persons.\r\n3. Trader: Means a person who engages in the exchange, transfer, custody, subscription, lending or borrowing of virtual assets, or in other types of transactions approved by the competent authority.\r\n4. Customer: Means a person who receives any of the services set forth in the subparagraphs of Article 6, paragraph 1 provided by a virtual asset service provider.\r\n5. Foreign virtual asset service provider: Means a virtual asset service provider organized and registered under foreign laws for profit-making purposes.\r\n6. Stablecoin: Means a virtual asset that purports to maintain a stable value pegged to the value of one or more fiat currencies.\r\n7. Wallet: Means an application or device used to store the cryptographic keys required to use virtual assets."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 4",
+      "EngArticleContent": "To promote inclusive finance and the development of financial technology, any person, not limited to virtual asset service providers, may apply to conduct innovative experimentation of virtual asset businesses under the Financial Technology Development and Innovative Experimentation Act.\r\nThe innovative experimentation referred to in the preceding paragraph may be exempted from the provisions of this Act during the period and within the scope approved by the competent authority.\r\nThe competent authority shall review the appropriateness of this Act and relevant financial laws and regulations taking into account the implementation status of the innovative experimentation referred to in paragraph 1."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 5",
+      "EngArticleContent": "To promote international cooperation between the competent virtual asset authorities of the Republic of China and other countries, the competent authority or its authorized agencies, institutions, or groups may, based on the principle of reciprocity, sign cooperation treaties, agreements, or arrangements with foreign governments, institutions, or international organizations regarding information exchange, technical cooperation, investigative assistance, and other related matters.\r\nUnless it would jeopardize the national interest or the rights and interests of the transacting public would be impaired, the competent authority may, per the treaties, agreements, or arrangements signed pursuant to the preceding paragraph, request relevant agencies or require relevant institutions, juristic persons, organizations, or natural persons to provide necessary information in accordance with such treaties, agreements, or arrangements, and provide such information, based on the principles of reciprocity and confidentiality, to foreign governments, institutions, or international organizations that have signed cooperation treaties, agreements, or arrangements with the Republic of China."
+    },
+    {
+      "EngArticleType": "C",
+      "EngArticleNo": "",
+      "EngArticleContent": "   Chapter II Virtual Asset Service Providers"
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 6",
+      "EngArticleContent": "Virtual asset business operated under this Act refers to the provision of the following services for others as a business within the territory of the Republic of China:\r\n1. Exchange between virtual assets and New Taiwan Dollars, foreign currencies, or currencies issued by the Mainland Area, Hong Kong, or Macao, and related services.\r\n2. Exchange between virtual assets, and related services.\r\n3. Transfer of virtual assets, and related services.\r\n4. Custody or administration of virtual assets or instruments used to control virtual assets, and related services.\r\n5. Issuance or distribution of virtual assets, and related services.\r\n6. Receiving a transfer of virtual assets and agreeing to return or deliver virtual assets of an equal or greater quantity or value, and related services.\r\n7. Other virtual asset services approved by the competent authority.\r\nA person operating any of the businesses set forth in the subparagraphs of the preceding paragraph is a virtual asset service provider, and its type is determined according to the following subparagraphs:\r\n1. A provider operating the business under subparagraph 1 or 2 of the preceding paragraph is a virtual asset exchanger\r\n2. A virtual asset exchanger operating the business of a centralized virtual asset trading market is a virtual asset trading platform operator.\r\n3. A provider operating the business under subparagraph 3 of the preceding paragraph is a virtual asset transferor.\r\n4. A provider operating the business under subparagraph 4 of the preceding paragraph is a virtual asset custodian.\r\n5. A provider operating the business under subparagraph 5 of the preceding paragraph is a virtual asset underwriter.\r\n6. A provider operating the business under subparagraph 6 of the preceding paragraph is a virtual asset borrower.\r\n7. A provider operating the business under subparagraph 7 of the preceding paragraph is an other virtual asset service provider."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 7",
+      "EngArticleContent": "A virtual asset service provider shall, based on its type specified in the preceding article, paragraph 2, obtain permission from the competent authority and be issued a license respectively prior to commencing business. Unless otherwise provided by the competent authority, no person shall engage in the respective virtual asset business without obtaining permission and being issued a license.\r\nA virtual asset service provider that establishes a branch or sets up automated service equipment shall obtain permission or approval from the competent authority.\r\nA foreign virtual asset service provider that establishes a branch within the territory of the Republic of China shall obtain permission from the competent authority and be issued a license.\r\nA financial institution may, with the permission of the competent authority, concurrently operate virtual asset business, and shall be a virtual asset service provider under this Act.\r\nRegulations governing the conditions for the establishment of virtual asset service providers, their branches, and automated service equipment in the preceding four paragraphs; the procedures for applying for permission or approval; the required documents to be submitted; the revocation of permission or approval; the qualifications for the concurrent operation by financial institutions and the types of business they may conduct; and other related matters shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 8",
+      "EngArticleContent": "Unless otherwise provided by the competent authority, a virtual asset service provider shall operate its business within the business scope approved by the competent authority. Any addition of virtual asset business or engagement in other businesses shall be approved by the competent authority.\r\nA virtual asset service provider shall obtain approval from the competent authority prior to any relocation, closure, commencement of business, suspension of business, resumption of business, termination of business, dissolution, or change in its business scope.\r\nRegulations governing the administration of business operations and finances; the conditions and procedures for applying for approval; the required documents to be submitted; the revocation of approval; and other matters to be complied with for the virtual asset service providers under the preceding two paragraphs shall be prescribed by the competent authority.\r\nIf the administration of the business operations and finances of virtual asset service providers under the preceding paragraph involve matters within the functions of the Central Bank, the regulations shall be prescribed by the competent authority in consultation with the Central Bank."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 9",
+      "EngArticleContent": "The organization of a virtual asset service provider shall be limited to a company limited by shares. However, this shall not apply to a foreign virtual asset service provider establishing a branch under Article 7. paragraph 3, a financial institution concurrently operating virtual asset business under Article 7, paragraph 4, or other organizational forms approved by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 10",
+      "EngArticleContent": "The name of a virtual asset service provider shall bear the words \"virtual asset\". However, this requirement shall not apply to a financial institution concurrently operating virtual asset business under Article 7, paragraph 4.\r\nNo person other than a virtual asset service provider shall use the name referred to in the preceding paragraph, or any name that is likely to cause others to mistake it for a virtual asset service provider."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 11",
+      "EngArticleContent": "A virtual asset service provider shall maintain a minimum amount of capital or allocated operating funds, the amount of which shall be prescribed by the competent authority.\r\nBefore commencing business, a virtual asset service provider shall deposit an operating bond with a financial institution designated by the competent authority, the amount of which shall be prescribed by the competent authority.\r\nCreditors of a virtual asset service provider with claims arising from its virtual asset businesses shall have a preferential right to be paid out of the operating bond referred to in the preceding paragraph.\r\nWhen the operating bond falls below the amount prescribed in paragraph 2 because the virtual asset service provider has performed its liability under the preceding paragraph, the virtual asset service provider shall make up the shortfall."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 12",
+      "EngArticleContent": "Regulations governing the qualifications, code of conduct, training, and other matters to be complied with for the responsible persons and associated persons of a virtual asset service provider shall be prescribed by the competent authority.\r\nA person who does not meet the qualifications prescribed in the regulations referred to in the preceding paragraph shall not serve as a responsible person or associated person of a virtual asset service provider; if such person has already assumed office, the competent authority shall remove such person from office.\r\nA person who has been convicted by a final and non-appealable judgment of virtual asset fraud, money laundering, or an offense in violation of this Act, and whose sentence has not been executed, whose sentence execution has not been completed, or for whom five years have not elapsed since the completion of sentence execution, expiration of probation, or granting of a pardon, shall not serve as a responsible person of a virtual asset service provider; if such person has already assumed office, the competent authority shall remove such person from office."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 13",
+      "EngArticleContent": "The total external liabilities of a virtual asset service provider shall not exceed a specified multiple of its net worth, and its total current liabilities shall not exceed a specified percentage of its total current assets. However, this shall not apply to financial institutions concurrently operating virtual asset business under Article 7, paragraph 4.\r\nThe multiple and percentage referred to in the preceding paragraph shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 14",
+      "EngArticleContent": "A virtual asset service provider shall establish an internal control and internal audit system. The regulations governing the objectives, principles, policies, operating procedures, and other matters to be complied with thereof shall be prescribed by the competent authority.\r\nA virtual asset service provider shall establish a security management system for its information and communication systems, policies for the management and confidentiality of operational information, and a business continuity policy, and adopt appropriate measures and procedures. Regulations governing these matters shall be prescribed by the competent authority, which may consult with the Ministry of Digital Affairs or other relevant agencies when necessary."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 15",
+      "EngArticleContent": "If a virtual asset service provider entrusts the handling of its operations to others, it shall establish internal operating systems and procedures regarding the scope of the entrusted matters, protection of customer rights and interests, risk management, and internal control principles. Regulations governing these matters shall be prescribed by the competent authority.\r\nWhere a virtual asset service provider entrusts the handling of its operations to others, if customer rights and interests are damaged due to an intentional or negligent act of the entrusted institution or its employees, the virtual asset service provider shall remain liable to the customers to the same extent, in accordance with the law."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 16",
+      "EngArticleContent": "A virtual asset service provider, in providing virtual asset services, shall act in accordance with the principles of fairness, reasonableness, and good faith, and shall fulfill the duty of care of a good administrator and the duty of loyalty."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 17",
+      "EngArticleContent": "Unless otherwise provided by other laws or by the competent authority, a virtual asset service provider shall keep confidential all customer data, transaction data, and other related data.\r\nThe competent authority may order a virtual asset service provider to establish written confidentiality measures for the data required to be kept confidential under the preceding paragraph, and to disclose the material items of such confidentiality measures via the internet or in a manner designated by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 18",
+      "EngArticleContent": "Assets held in custody for customers by a virtual asset service provider shall be kept segregated and independent from its own property, in the manner prescribed by the competent authority.\r\nCreditors of a virtual asset service provider shall not make any claim against, or exercise any other right over, customer assets held in custody by the virtual asset service provider.\r\nIn the event of the bankruptcy of a virtual asset service provider, customer assets held in its custody shall not form part of its bankruptcy estate.\r\nExcept for disposing of a customer's assets in accordance with the customer's instructions, setting off a customer's fee obligations owed to it in accordance with the law, or acting on other grounds permitted by the competent authority, a virtual asset service provider shall not use, or instruct a financial institution to use, customer assets."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 19",
+      "EngArticleContent": "For the receipt and payment of fiat currency involved in operating virtual asset business, a virtual asset service provider may, with the customer's consent, hold the customer's fiat currency in a segregated deposit account of the same currency opened by the virtual asset service provider at a financial institution.\r\nA virtual asset service provider shall place the customer's fiat currency held under the preceding paragraph in trust or obtain a full performance guarantee from a bank.\r\nWhere a virtual asset service provider holds customer fiat currency under the preceding two paragraphs, the provisions of the regulations prescribed under Article 26, paragraphs 3 and 4 shall apply mutatis mutandis."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 20",
+      "EngArticleContent": "A virtual asset service provider shall not refuse a customer's request to withdraw or transfer their assets. However, this shall not apply where otherwise provided by other laws or under special circumstances specified by the competent authority.\r\nA virtual asset service provider may suspend the deposit, withdrawal, or transfer of assets, or suspend all or part of the trading functions, for a customer with transactions that are suspected to be illegal or are obviously irregular.\r\nRegulations governing the criteria for identifying customers with suspected illegal or obviously irregular transactions referred to in the preceding paragraph, the operating procedures for suspending deposits, withdrawals, transfers, or transactions, and other matters to be complied with shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 21",
+      "EngArticleContent": "The competent authority may impose restrictions on the total amount of virtual assets lent by a virtual asset service provider in conducting virtual asset lending business, the lending limit for individual virtual assets, and lending to related parties or affiliated enterprises. Regulations governing such limits, lending transaction rules, the scope of related parties and affiliated enterprises, and other matters to be complied with shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 22",
+      "EngArticleContent": "A virtual asset service provider shall periodically file with the competent authority and publicly disclose its financial reports audited and attested, or reviewed, by certified public accountants.\r\nRegulations governing the content, scope of application, operating procedures, preparation, audit, attestation or review, filing procedures, filing periods, matters for public disclosure, retention, preservation, and other matters to be complied with regarding financial reports referred to in the preceding paragraph shall be prescribed by the competent authority, and Chapters IV, VI, and VII of the Business Accounting Act shall not apply."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 23",
+      "EngArticleContent": "The financial, operational, or other information of a virtual asset service provider shall be disclosed to the public and reported to the competent authority; regulations governing the method, items, scope, timing, and other matters to be complied with for such disclosure and reporting shall be prescribed by the competent authority.\r\nA virtual asset service provider shall retain records related to the virtual asset services it provided to customers, for inspection.\r\nThe service records referred to in the preceding paragraph shall be preserved for five years from the date of termination of the service relationship. However, in the event of a dispute, they shall be preserved until the dispute is resolved.\r\nRegulations governing the scope of application, procedures, and methods for retaining the records referred to in paragraph 2 shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 24",
+      "EngArticleContent": "A virtual asset exchanger shall ensure that a virtual asset for which it provides exchange services has an issuance disclosure document complying with the requirements of the competent authority before providing such services, and shall publicly disclose the issuance disclosure document for such virtual asset. However, this shall not apply where otherwise provided by the competent authority or under any of the following circumstances:\r\n1. The virtual asset is issued without consideration.\r\n2. The virtual asset is issued as compensation for labor for maintaining the operation of its distributed ledger or validating its transactions."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 25",
+      "EngArticleContent": "A virtual asset trading platform operator shall establish review criteria and review procedures for the listing and delisting of virtual assets. Regulations governing the establishment of such review criteria and procedures and other matters to be complied with shall be prescribed by the competent authority.\r\nA virtual asset trading platform operator shall report the virtual assets for which it provides centralized trading market services to the competent authority for approval and recordation. Regulations governing the procedures, conditions, and revocation of such approval and recordation, and other matters to be complied with for virtual asset trading platform operators shall be prescribed by the competent authority.\r\nA virtual asset trading platform operator shall establish mechanisms to prevent unfair market transactions and measures such as alerts for detecting abnormal price or volume movements."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 26",
+      "EngArticleContent": "The property rights in customer virtual assets held in custody by a virtual asset custodian belong to the customer. The virtual asset custodian shall not enter into an agreement with a customer to transfer property rights to the virtual asset custodian.\r\nA virtual asset custodian receiving virtual assets from a customer shall not hold them in commingled custody with its own virtual assets.\r\nA virtual asset custodian shall set up measures for frequent and regular reconciliations of customer assets held in custody, and engage a certified public accountant to issue a report; such report shall be filed with the competent authority and publicly disclosed.\r\nRegulations governing the types, filing procedures, matters for public disclosure, retention, preservation, and other matters to be complied with regarding the reports referred to in the preceding paragraph shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 27",
+      "EngArticleContent": "Where a virtual asset custodian entrusts the custody of a customer’s virtual assets to another person, such person shall be limited to a virtual asset custodian permitted by the competent authority.\r\nUnder the circumstances referred to in the preceding paragraph, the virtual asset custodian shall inform the customer. Where the rights and interests of a customer are damaged due to the intentional misconduct or negligence of the entrusted institution or its employees, the virtual asset custodian shall remain liable to the customer to the same extent, in accordance with the law."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 28",
+      "EngArticleContent": "A virtual asset underwriter shall ensure that a virtual asset for which it provides issuance or distribution and related services has an issuance disclosure document complying with the requirements of the competent authority before providing such services, and shall publicly disclose the issuance disclosure document for such virtual asset. However, this shall not apply under any of the circumstances referred to in the proviso to Article 24.\r\nA virtual asset underwriter shall establish review criteria and review procedures for virtual assets for which it provides issuance or distribution and related services. Regulations governing the establishment of such review criteria and procedures, and other matters to be complied with shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "C",
+      "EngArticleNo": "",
+      "EngArticleContent": "   Chapter III The Virtual Asset Service Provider Association"
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 29",
+      "EngArticleContent": "A virtual asset service provider shall not commence business without having joined the Association.\r\nThe Association shall not, without good cause, refuse membership to a virtual asset service provider or attach improper conditions to its membership.\r\nExcept as otherwise provided by this Act, the establishment, organization, and supervision of the Association shall be governed by the provisions of the Commercial Group Act."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 30",
+      "EngArticleContent": "The Association shall formulate its articles of association for the purposes of ensuring the sound operation and development of virtual asset business, safeguarding the order of the virtual asset transaction market, coordinating industry self-regulation, and promoting innovation in the virtual asset industry. Regulations governing matters required to be specified in the Association’s articles of association, supervisory matters, the qualifications for its responsible persons and associated persons, financial and business matters, and other matters to be complied with shall be prescribed by the competent authority.\r\nTo fulfill its self-regulatory functions and support the development of virtual asset business, the Association may collect necessary fees from its members in addition to those specified in the Commercial Group Act. The types and rates of such fees shall be drafted by the Association and reported to the competent authority for recordation."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 31",
+      "EngArticleContent": "Where the competent authority considers it necessary for the protection of the public interest or the rights and interests of traders, it may order the Association to amend its articles of association, rules, or resolutions, or to provide reference materials or reports, or to perform other specific acts.\r\nWhere any director or supervisor of the Association violates laws or regulations, neglects the implementation of the Association’s articles of association or rules, abuses their authority, or violates the principle of good faith, the competent authority may issue a reprimand or order the Association to remove them from office."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 32",
+      "EngArticleContent": "The Association may, in accordance with the provisions of its articles of association, impose necessary sanctions on a member or its member representative for violations of the articles of association, rules, self-regulatory convention, related business self-regulatory codes, or resolutions of the general meeting of members or board of directors.\r\nThe Association shall formulate a member self-regulatory convention and regulations governing sanctions and appeals, which shall be adopted by the general meeting of members and submitted to the competent authority for approval prior to implementation; the same shall apply to any amendments thereto."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 33",
+      "EngArticleContent": "The Association shall periodically conduct education and outreach for virtual asset service providers, customers, or the public.\r\nThe Association shall assist virtual asset service providers in conducting education and training for their responsible persons and associated persons. Where necessary, the Association may conduct such education and training."
+    },
+    {
+      "EngArticleType": "C",
+      "EngArticleNo": "",
+      "EngArticleContent": "   Chapter IV Stablecoin Issuance and Management"
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 34",
+      "EngArticleContent": "To issue a stablecoin within the Republic of China, the issuer shall apply to the competent authority for permission.\r\nBefore granting the permission in the preceding paragraph, the competent authority shall consult with and obtain the consent of the Central Bank.\r\nA stablecoin issuer applying for the permission in paragraph 1 shall be limited to a company limited by shares, and its minimum paid-in capital shall be prescribed by the competent authority.\r\nRegulations governing the qualifications of an issuer applying for the permission in paragraph 1, the application procedures, required documentation, types of stablecoins that may be issued, the scenarios of use, the revocation of permission, and other compliance requirements shall be prescribed by the competent authority, and may, when necessary, be reviewed and amended in consultation with the Central Bank, relevant industry associations, or relevant agencies."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 35",
+      "EngArticleContent": "If a virtual asset service provider provides any of the services set forth in the subparagraphs of Article 6, paragraph 1 involving a stablecoin, it shall, unless otherwise provided by the competent authority, ensure that the stablecoin has been permitted for issuance under Article 34, paragraph 1, or has been approved for transaction upon application to the competent authority, before it may provide such services. Regulations governing the procedures and conditions for such applications by virtual asset service providers for approval for transaction, the revocation of approval, and other matters to be complied with shall be prescribed by the competent authority in consultation with the Central Bank."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 36",
+      "EngArticleContent": "A stablecoin issuer shall establish and maintain full reserve assets deposited with financial institutions within the territory of the Republic of China, and such reserve assets shall be segregated and independent from its own property. Except for the reserves deposited under paragraph 2, the reserve assets shall be placed entirely in trust with financial institutions for custody, and shall be subject to periodic auditing.\r\nWhen the total face value of stablecoins issued by a stablecoin issuer reaches a certain amount, the issuer shall deposit a sufficient amount of reserve, which shall be counted towards the reserve assets under the preceding paragraph. The portion of stablecoin issuance involving foreign exchange shall be handled in accordance with the regulations of the Central Bank.\r\nA stablecoin issuer may not utilize the reserve assets referred to in paragraph 1, except on grounds prescribed by the competent authority.\r\nRegulations governing the procedures and methods for the establishment, utilization, and periodic audit of the reserve assets referred to in paragraph 1 and the preceding paragraph, and other compliance requirements, shall be prescribed by the competent authority in consultation with the Central Bank.\r\nRegulations governing the certain amount referred to in paragraph 2, percentage for depositing the reserve, method of deposit, adjustment, audit, and other compliance requirements, shall be prescribed by the Central Bank in consultation with the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 37",
+      "EngArticleContent": "A stablecoin issuer shall issue and redeem stablecoins at face value.\r\nA stablecoin issuer may not pay any form of interest or yield on the stablecoins it issues.\r\nA stablecoin issuer may not refuse a stablecoin holder’s application for redemption, and shall complete redemption as promptly as possible after receiving a redemption application. However, this restriction does not apply where otherwise provided by other laws or by the competent authority.\r\nRegulations governing the procedures, methods, and other compliance requirements for the issuance and redemption of stablecoins referred to in paragraph 1 shall be prescribed by the competent authority in consultation with the Central Bank."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 38",
+      "EngArticleContent": "A person that is not a stablecoin holder may not make any claim against, or exercise any other right over, the reserve assets referred to in Article 36, paragraph 1.\r\nIn the event of bankruptcy of a stablecoin issuer, the reserve assets referred to in Article 36, paragraph 1 does not form part of its bankruptcy estate, and stablecoin holders have a preferential right to be paid out of the reserve assets."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 39",
+      "EngArticleContent": "A stablecoin issuer shall establish, for the issuance and redemption of stablecoins, an internal control and internal audit system, a security management system for its information and communication systems, and a business continuity policy. Regulations governing these matters shall be prescribed by the competent authority in consultation with the Central Bank."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 40",
+      "EngArticleContent": "A stablecoin issuer shall keep confidential all transaction data and other relevant data regarding stablecoin issuance and redemption, except as otherwise provided by other laws or the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 41",
+      "EngArticleContent": "A stablecoin issuer shall publicly disclose the following information:\r\n1. The issuance disclosure document.\r\n2. The reserve assets management policy and the stablecoin redemption policy.\r\n3. The outstanding balance of stablecoins in circulation.\r\n4. The composition and value of the reserve assets, and the results of periodic auditing conducted under Article 36, paragraph 1.\r\n5. The external audit reports on the reserve assets.\r\n6. Other information designated by the competent authority.\r\nRegulations governing the frequency, procedures, methods, and other compliance requirements for the disclosure of information referred to in the preceding paragraph shall be prescribed by the competent authority in consultation with the Central Bank.\r\nA stablecoin issuer shall report data relating to stablecoin issuance in accordance with the regulations of the competent authority and the Central Bank."
+    },
+    {
+      "EngArticleType": "C",
+      "EngArticleNo": "",
+      "EngArticleContent": "   Chapter V Administration and Supervision"
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 42",
+      "EngArticleContent": "In the issuance or transaction of virtual assets, no person shall engage in misrepresentation, fraud, concealment, or any other act likely to mislead others, with respect to information that would be sufficient to have a material impact on the issuance or transaction of virtual assets.\r\nInformation that would have a material impact on the issuance or transaction of virtual assets, as referred to in the preceding paragraph, means information that has a material impact on the issuance or trading price of the virtual assets, or a material impact on the subscription or transaction decisions of reasonable traders.\r\nA person who violates the provisions of paragraph 1 shall be liable to compensate bona fide virtual asset traders for damage suffered as a result.\r\nWith respect to virtual assets, except for necessary measures adopted by a virtual asset service provider in accordance with rules of the competent authority to maintain equilibrium in the trading market price, no person shall, with intent to influence the trading price of virtual assets or to create a false appearance of active trading of virtual assets, directly or indirectly engage in manipulative conduct that influences the trading price or supply or demand of virtual assets.\r\nA person who violates the preceding paragraph shall be liable to compensate bona fide virtual asset traders for damage suffered as a result.\r\nThe right to claim compensation for damage under Paragraph 3 and the preceding paragraph shall be extinguished if not exercised within two years from the time the claimant becomes aware of the cause entitling them to such compensation, or within five years from the date the cause for the compensation arose."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 43",
+      "EngArticleContent": "The competent authority may, for the protection of the public interest or the interests of traders, or for the maintenance of market order, at any time order a virtual asset service provider, the Association, a stablecoin issuer, or a related party having financial or business dealings with any of them, to submit financial or business reports or other related data within a specified time limit, and may directly dispatch personnel or entrust an appropriate institution to inspect the business, property, equipment, account books, documents, electromagnetic records, systems, wallets, or other related items or data of the virtual asset service provider, the Association, the stablecoin issuer, or their related parties. Where a material suspicion of a violation of laws or regulations is discovered, it may also place under seal or impound the related documents.\r\nWhere the competent authority considers it necessary, it may at any time designate lawyers, certified public accountants, or other professional or technical personnel to conduct the inspection under the preceding paragraph and to submit a report or express an opinion to the competent authority based on facts; the expenses thereof shall be borne by the person inspected.\r\nWhere a person is suspected of violating this Act, the competent authority may request other agencies or order financial institutions to provide necessary information or records.\r\nThe competent authority shall assist judicial police agencies in retrieving high-risk virtual asset address data from virtual asset service providers, and supervise virtual asset service providers in cooperating with judicial police agencies to establish a joint defense and notification mechanism. Upon receiving a notification from a judicial police agency, a virtual asset service provider shall continuously monitor the virtual asset address notified.\r\nInformation obtained in the execution of this article shall not be published or provided to any other person, except as necessary for sound supervision or for the protection of traders.\r\nThe scope of related parties under paragraph 1 shall be prescribed by the competent authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 44",
+      "EngArticleContent": "Where a virtual asset service provider violates laws, regulations, or its articles of incorporation, or is likely to impede its sound operation, the competent authority may, in addition to issuing an official reprimand or ordering it to take corrective action within a specified time limit, impose any of the following dispositions depending on the severity of the circumstances:\r\n1. A warning.\r\n2. Voiding a resolution adopted at a statutory meeting.\r\n3. Ordering the virtual asset service provider to remove its responsible person or other relevant personnel from their duties, or to suspend such person from performing their duties for a period not exceeding one year.\r\n4. Suspending all or part of the business of the virtual asset service provider for a period not exceeding six months.\r\n5. Ordering or prohibiting the disposition or transfer of specific assets.\r\n6. Voiding or revoking the business permission.\r\n7. Other necessary dispositions."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 45",
+      "EngArticleContent": "Where a responsible person or employee of a virtual asset service provider violates this Act or other relevant laws or regulations, the competent authority may, depending on the severity of the circumstances, order the virtual asset service provider to suspend that person from performing their duties for a period not exceeding one year, or to remove that person from their duties."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 46",
+      "EngArticleContent": "Where a virtual asset service provider has its business permission voided or revoked, or is ordered to suspend business, by the competent authority pursuant to this Act, or voluntarily dissolves or suspends all or part of its business, it shall wind up the virtual asset business matters that it conducted before such voidance, revocation, order to suspend business, or voluntary dissolution or suspension of business.\r\nA virtual asset service provider whose business permission is voided or revoked shall, in winding up the matters under the preceding paragraph and within the scope of the purpose of such winding-up, still be deemed a virtual asset service provider. A virtual asset service provider ordered to suspend business, or approved to dissolve or suspend business, shall, within the scope of winding up the virtual asset matters it conducted prior to such suspension or dissolution, be deemed not to have suspended business or been dissolved.\r\nWhere a virtual asset service provider, due to significant deterioration in its business or financial condition, is unable to pay its debts, or is likely to harm customer rights and interests, the competent authority may notify relevant agencies or institutions to prohibit the virtual asset service provider and its responsible persons or employees from transferring or delivering property, creating any encumbrance on it, or exercising any other right, or order it to transfer its business to another virtual asset service provider.\r\nWhere a virtual asset service provider is unable to continue operating its business due to a cause under paragraph 1 or the preceding paragraph, the competent authority may require it, within a specified time limit, to arrange for another virtual asset service provider to assume its business, and to report the arrangement to the competent authority for approval.\r\nWhere a virtual asset service provider is unable to proceed in accordance with the preceding paragraph, the competent authority may designate another virtual asset service provider to assume its business."
+    },
+    {
+      "EngArticleType": "C",
+      "EngArticleNo": "",
+      "EngArticleContent": "   Chapter VI Penal Provisions"
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 47",
+      "EngArticleContent": "A person who violates Article 42, paragraph 1 or paragraph 4 shall be punished with imprisonment for not less than three years and not more than ten years, and may additionally be fined a sum of not less than NT$10 million and not more than NT$200 million.\r\nA person who commits an offense under the preceding paragraph and voluntarily surrenders to the authorities after committing the offense, and pays, within six months from the date of surrender, the full amount agreed in mediation or settlement with the victim, may have their punishment reduced or remitted; and where, as a result, a person who initiated, presided over, manipulated, or directed a criminal organization is apprehended, or all property or property interests delivered by victims and obtained by such organization can thereby be seized, the punishment may be remitted.\r\nA person who commits an offense under paragraph 1, makes a full confession during both the investigation and all trial proceedings, and pays, within six months from the date of the first confession made during the prosecutor’s investigation, the full amount agreed in mediation or settlement with the victim, may have their punishment reduced; and where, as a result, a person who initiated, presided over, manipulated, or directed a criminal organization is apprehended, or all property or property interests delivered by victims and obtained by such organization can be seized, the punishment may be reduced or remitted.\r\nWhere the property or property interests obtained through the offense by a person who commits an offense under paragraph 1 exceed the maximum amount of the fine, the fine may be increased within the scope of the proceeds and interests obtained.\r\nCriminal proceeds obtained from the commission of an offense under paragraph 1 that belong to the offender, or to a natural person, juristic person, or unincorporated body other than the offender under the circumstances set forth in Article 38-1, paragraph 2 of the Criminal Code, shall be confiscated, except for those that shall be returned to the victim, a third party, or a person entitled to claim damages."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 48",
+      "EngArticleContent": "A person who violates Article 7, paragraph 1 or paragraph 3, or Article 34, paragraph 1 shall be punished with imprisonment for not more than seven years, and may additionally be fined not more than NT$100 million.\r\nWhere the representative, agent, employee, or other person engaged in business of a juristic person commits the offense under the preceding paragraph in the performance of duties, the person responsible for the act shall be punished, and the juristic person shall also be subject to the fine prescribed in the preceding paragraph."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 49",
+      "EngArticleContent": "Where a virtual asset service provider violates Article 18, paragraph 4 or Article 19, paragraph 2, or a stablecoin issuer violates Article 36, paragraph 3, its person responsible for the act shall be punished with imprisonment for not more than five years, and may additionally be fined not more than NT$50 million.\r\nIn the circumstances under the preceding paragraph, in addition to punishing the person responsible for the act, the virtual asset service provider or stablecoin issuer shall also be subject to the fine prescribed in the preceding paragraph."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 50",
+      "EngArticleContent": "A person who falls under any of the following circumstances shall be punished with imprisonment for not more than three years, detention, and/or a fine of not more than NT$2.4 million:\r\n1. Making false or concealed entries in the matters applied for under Article 7, paragraph 1, paragraph 3, or paragraph 4, Article 8, paragraph 1, or Article 34, paragraph 1.\r\n2. Making false or concealed entries in the content of a financial or business report or other relevant data that the competent authority has ordered a virtual asset service provider, a stablecoin issuer, or a related party having financial or business dealings therewith to submit under Article 43, paragraph 1.\r\n3. Making false or concealed entries in the content of account books, statements, vouchers, financial reports, or other business-related documents required under law or under an order issued by the competent authority based on law.\r\n4. Forging, altering, destroying, concealing, or covering up working papers, relevant records, or documents with the intent to obstruct an inspection by the competent authority or an investigation by a judicial authority."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 51",
+      "EngArticleContent": "A person who violates Article 10, paragraph 2 shall be punished with imprisonment for not more than one year, detention, and/or a fine of not more than NT$1.2 million."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 52",
+      "EngArticleContent": "If a person falls under any of the following circumstances, they shall be punished with an administrative fine of not less than NT$300,000 and not more than NT$6 million, and may be ordered to take corrective action within a specified time limit; if the corrective action is not completed within the time limit, an administrative fine may be imposed for each successive violation:\r\n1. Violating Article 7, paragraph 2; Article 11, paragraph 4; Article 13, paragraph 1; Article 18, paragraph 1; Article 26, paragraph 3 as applied mutatis mutandis under Article 19, paragraph 3; Article 20, paragraph 1; Article 21; Article 24; Article 27; Article 29, paragraphs 1 or 2; or Article 35.\r\n2. Violating the provisions regarding financial or business administration in the regulations prescribed under Article 8, paragraphs 1, 2, or 3.\r\n3. Failing to establish, in accordance with Article 14, an internal control system, an internal audit system, a security management system for information and communication systems, policies for the management and confidentiality of operational information, or business continuity policies, or failing to adopt appropriate procedures or measures, or failing to faithfully execute the same.\r\n4. Failing to establish internal operating systems and procedures in accordance with Article 15, or failing to faithfully execute the same.\r\n5. Violating Article 17, paragraph 1, or failing to establish written confidentiality measures in accordance with an order issued by the competent authority under the same Article, paragraph 2, or failing to disclose the important matters of such confidentiality measures in the manner prescribed.\r\n6. Violating the provisions regarding financial report preparation, filing, public disclosure, retention, or preservation in the regulations prescribed under Article 22, paragraphs 1 or 2.\r\n7. Violating Article 23, the opening clause of paragraph 1; paragraph 2; or paragraph 3; or the provisions concerning the method, items, scope, or timing of information disclosure and reporting in the regulations prescribed under Article 23, the latter part of paragraph 1.\r\n8. Failing to establish review criteria and review procedures in accordance with Article 25, paragraph 1, or violating the same Article, paragraph 2.\r\n9. Violating Article 26, paragraph 1 to 3, or the provisions regarding the types, filing, public disclosure, retention, or preservation of reports in the regulations prescribed under the same Article, paragraph 4.\r\n10. Violating Article 28, paragraph 1, or failing to establish review criteria or review procedures in accordance with the same Article, paragraph 2.\r\n11. The Association violating the provisions regarding matters required to be included in its articles of association, the qualifications of its responsible persons and associated persons, or its finances or business in the regulations prescribed under Article 30, paragraph 1.\r\n12. A stablecoin issuer falls under any of the following circumstances:\r\nA. Violating Article 36, paragraph 1, or the provisions regarding the establishment of the reserve assets or the procedures and methods of periodic audit in the regulations prescribed under the same Article, paragraph 4.\r\nB. Violating Article 37, paragraphs 1 to 3, or the provisions regarding the procedures and methods of stablecoin issuance or redemption in the regulations prescribed under the same Article, paragraph 4.\r\nC. Failing to establish, in accordance with Article 39, an internal control system, internal audit system, security management systems for information and communication systems, or a business continuity policy, or failing to faithfully execute the same.\r\nD. Violating Article 40.\r\nE. Violating Article 41, paragraphs 1 or 3, or the provisions regarding the frequency, procedures, and methods of information disclosure in the regulations prescribed under the same Article, paragraph 2.\r\n13. The Association or a related party having financial or business dealings therewith making false or concealed entries in the content of a financial or business report or other relevant data that the competent authority has ordered it to submit under Article 43, paragraph 1.\r\n14. Failing to submit account books, statements, documents, or other reference or report materials ordered by the competent authority to be submitted within a specified time limit, or evading, obstructing, or refusing an inspection lawfully conducted by the competent authority.\r\nWhere an act subject to an administrative fine under the preceding paragraph involves minor circumstances, the administrative fine may be waived, or an order may first be given to take corrective action within a specified time limit, and where such corrective action has been completed, the administrative fine shall be waived.\r\nWhere a stablecoin issuer, in violation of Article 36, paragraph 2, fails to deposit a sufficient amount of reserve, the Central Bank shall, with respect to the shortfall, charge the issuer a penalty interest at the lowest accommodation rate announced by the Central Bank plus an additional five percent per annum. Where the violation circumstances are serious, the Central Bank may impose an administrative fine of not less than NT$300,000 and not more than NT$6 million."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 53",
+      "EngArticleContent": "Where a juristic person is subject to penalty for a violation of an administrative law obligation under this Act, the intentional act or negligence of its responsible person, associated person, or other employee shall be deemed the intentional act or negligence of the juristic person."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 54",
+      "EngArticleContent": "Where a fine assessed for an offense under this Act reaches NT$50 million and the offender lacks the ability to pay it in full, it shall be commuted to labor for a period of not more than two years, to be calculated by the ratio of the total amount of the fine to the number of days in two years; where the fine assessed reaches NT$100 million and the offender lacks the ability to pay it in full, it shall be commuted to labor for a period of not more than three years, to be calculated by the ratio of the total amount of the fine to the number of days in three years."
+    },
+    {
+      "EngArticleType": "C",
+      "EngArticleNo": "",
+      "EngArticleContent": "   Chapter VII Supplementary Provisions"
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 55",
+      "EngArticleContent": "A virtual asset service provider that, prior to the enforcement of this Act, has completed anti-money laundering registration under Article 6, paragraph 1 of the Money Laundering Control Act, or a financial institution that has been providing virtual asset services in accordance with the regulations of the competent authority, shall apply to the competent authority for permission within 12 months after the enforcement of this Act, and obtain permission and be issued a license by the competent authority within 21 months after the enforcement of this Act. Where it fails to apply to the competent authority for permission, or fails to obtain permission and be issued a license by the competent authority by the expiration of the prescribed time limit, it shall not continue operating virtual asset business.\r\nThe time limit for obtaining a license referred to in the preceding paragraph may, when necessary, be extended by three months, and such extension shall be limited to only one time."
+    },
+    {
+      "EngArticleType": "A",
+      "EngArticleNo": "Article 56",
+      "EngArticleContent": "The date of enforcement of this Act shall be prescribed by the Executive Yuan."
+    }
+  ]
+}
